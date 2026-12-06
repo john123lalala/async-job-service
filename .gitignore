@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.sqlite3
+
+# local study materials (not published)
+reference/
+LEARNING_GUIDE_zh.md
